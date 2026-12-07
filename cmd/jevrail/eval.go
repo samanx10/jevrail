@@ -6,8 +6,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/SamanPandey-in/jevrail/internal/config"
-	"github.com/SamanPandey-in/jevrail/internal/eval"
+	"github.com/samanx10/jevrail/internal/config"
+	"github.com/samanx10/jevrail/internal/eval"
 )
 
 func cmdEval(args []string) error {

@@ -13,13 +13,13 @@ Get jevrail installed, configured, and wired into your coding agent.
 **Direct install** (simplest):
 
 ```sh
-go install github.com/SamanPandey-in/jevrail/cmd/jevrail@latest
+go install github.com/samanx10/jevrail/cmd/jevrail@latest
 ```
 
 **From source** (recommended while pre-release):
 
 ```sh
-git clone https://github.com/SamanPandey-in/jevrail
+git clone https://github.com/samanx10/jevrail
 cd jevrail
 go install ./cmd/jevrail
 ```

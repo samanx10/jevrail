@@ -324,7 +324,7 @@ package policy
 import (
 	"fmt"
 
-	"github.com/SamanPandey-in/jevrail/internal/jev"
+	"github.com/samanx10/jevrail/internal/jev"
 )
 
 type Verdict int
@@ -567,7 +567,7 @@ jevrail/
 │   └── daemon/                     # Phase 2: unix socket + LRU
 ├── testdata/corpus/
 ├── docs/
-├── go.mod                          # module github.com/SamanPandey-in/jevrail
+├── go.mod                          # module github.com/samanx10/jevrail
 └── .goreleaser.yaml
 ```
 

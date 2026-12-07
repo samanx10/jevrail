@@ -10,7 +10,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/SamanPandey-in/jevrail/internal/shellparse"
+	"github.com/samanx10/jevrail/internal/shellparse"
 )
 
 // Verdict is a tier0-only decision. VerdictNone means "tier0 has no

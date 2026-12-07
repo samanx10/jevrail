@@ -4,9 +4,9 @@ import { Tabs } from "./Tabs";
 import { CodeBlock } from "./CodeBlock";
 import { track } from "@/lib/analytics";
 
-const GO_INSTALL_CMD = "go install github.com/SamanPandey-in/jevrail/cmd/jevrail@latest";
+const GO_INSTALL_CMD = "go install github.com/samanx10/jevrail/cmd/jevrail@latest";
 
-const FROM_SOURCE_CMD = `git clone https://github.com/SamanPandey-in/jevrail
+const FROM_SOURCE_CMD = `git clone https://github.com/samanx10/jevrail
 cd jevrail
 go install ./cmd/jevrail   # installs to $GOPATH/bin or $HOME/go/bin; add that to PATH`;
 

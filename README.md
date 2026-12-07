@@ -56,13 +56,13 @@ The README covers install, day-to-day commands, and configuration. Everything ab
 
 ```sh
 # from source (recommended while pre-release)
-git clone https://github.com/SamanPandey-in/jevrail
+git clone https://github.com/samanx10/jevrail
 cd jevrail
 go install ./cmd/jevrail  # installs to $GOPATH/bin or $HOME/go/bin: add that to PATH
 jevrail configure         # now works without ./ prefix if PATH is set
 
 # direct install
-go install github.com/SamanPandey-in/jevrail/cmd/jevrail@latest
+go install github.com/samanx10/jevrail/cmd/jevrail@latest
 
 # API key: stored once, reused everywhere (env var still wins if set)
 jevrail configure                  # interactive prompt, saved to ~/.config/jevrail/config.json (0600)

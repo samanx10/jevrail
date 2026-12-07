@@ -12,7 +12,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/SamanPandey-in/jevrail/internal/policy"
+	"github.com/samanx10/jevrail/internal/policy"
 )
 
 // FailMode controls what happens when the model is unreachable.

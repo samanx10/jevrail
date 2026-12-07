@@ -56,13 +56,13 @@ The README covers install, day-to-day commands, and configuration. Everything ab
 
 ```sh
 # from source (recommended while pre-release)
-git clone https://github.com/SamanPandey-in/jevrail
+git clone https://github.com/samanx10/jevrail
 cd jevrail
 go install ./cmd/jevrail  # installs to $GOPATH/bin or $HOME/go/bin: add that to PATH
 jevrail configure         # now works without ./ prefix if PATH is set
 
 # direct install
-go install github.com/SamanPandey-in/jevrail/cmd/jevrail@latest
+go install github.com/samanx10/jevrail/cmd/jevrail@latest
 
 # API key: stored once, reused everywhere (env var still wins if set)
 jevrail configure                  # interactive prompt, saved to ~/.config/jevrail/config.json (0600)
@@ -131,7 +131,7 @@ Full worked examples, sample output, and flags for every command above: [docs/US
 }
 ```
 
-See [`config.example.json`](https://github.com/SamanPandey-in/jevrail/blob/main/config.example.json). Rules:
+See [`config.example.json`](https://github.com/samanx10/jevrail/blob/main/config.example.json). Rules:
 
 - `model`: pin a version; `jev-latest` can silently change answers. `doctor` warns if unpinned.
 - `base_url`: any compatible `POST /v1/systemone` endpoint (TypeSafe or a gateway). Client is `internal/jev/client.go:54`.
@@ -165,4 +165,4 @@ Building and testing from source: [docs/DEVELOPMENT.md](DEVELOPMENT.md). Where t
 
 ---
 
-MIT: see [LICENSE](https://github.com/SamanPandey-in/jevrail/blob/main/LICENSE).
+MIT: see [LICENSE](https://github.com/samanx10/jevrail/blob/main/LICENSE).

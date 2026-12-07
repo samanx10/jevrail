@@ -55,7 +55,7 @@ export function LegalLayout({
           <Link href="/contact" className="hover:text-foreground transition-colors">Contact</Link>
           <span>
             Built by{" "}
-            <a href="https://github.com/SamanPandey-in" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
+            <a href="https://github.com/samanx10" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
               Saman Pandey
             </a>
           </span>

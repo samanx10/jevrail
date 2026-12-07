@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/SamanPandey-in/jevrail/internal/config"
-	opencodeplugin "github.com/SamanPandey-in/jevrail/plugin/opencode"
+	"github.com/samanx10/jevrail/internal/config"
+	opencodeplugin "github.com/samanx10/jevrail/plugin/opencode"
 )
 
 var opencodePluginSource = opencodeplugin.Source

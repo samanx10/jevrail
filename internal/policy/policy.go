@@ -6,7 +6,7 @@ package policy
 import (
 	"fmt"
 
-	"github.com/SamanPandey-in/jevrail/internal/jev"
+	"github.com/samanx10/jevrail/internal/jev"
 )
 
 type Verdict int

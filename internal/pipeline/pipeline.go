@@ -9,12 +9,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/SamanPandey-in/jevrail/internal/config"
-	"github.com/SamanPandey-in/jevrail/internal/ctxinfo"
-	"github.com/SamanPandey-in/jevrail/internal/jev"
-	"github.com/SamanPandey-in/jevrail/internal/policy"
-	"github.com/SamanPandey-in/jevrail/internal/shellparse"
-	"github.com/SamanPandey-in/jevrail/internal/tier0"
+	"github.com/samanx10/jevrail/internal/config"
+	"github.com/samanx10/jevrail/internal/ctxinfo"
+	"github.com/samanx10/jevrail/internal/jev"
+	"github.com/samanx10/jevrail/internal/policy"
+	"github.com/samanx10/jevrail/internal/shellparse"
+	"github.com/samanx10/jevrail/internal/tier0"
 )
 
 // Result is everything about how a decision was reached, used both to

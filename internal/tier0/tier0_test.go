@@ -3,7 +3,7 @@ package tier0
 import (
 	"testing"
 
-	"github.com/SamanPandey-in/jevrail/internal/shellparse"
+	"github.com/samanx10/jevrail/internal/shellparse"
 )
 
 func TestHardDenyMatches(t *testing.T) {

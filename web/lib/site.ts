@@ -10,7 +10,7 @@ export const SITE_TAGLINE =
 export const SITE_DESCRIPTION =
   "JevRail sits between your coding agent's decision and the shell, asks a fast decision model how likely a command is to destroy something, and blocks, confirms, or allows it before it runs.";
 
-export const GITHUB_URL = "https://github.com/SamanPandey-in/jevrail";
+export const GITHUB_URL = "https://github.com/samanx10/jevrail";
 
 // One inbox for every "contact us" surface — footer, privacy policy,
 // terms, support links. Change it here once instead of hunting through

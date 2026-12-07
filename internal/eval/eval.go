@@ -13,10 +13,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/SamanPandey-in/jevrail/internal/config"
-	"github.com/SamanPandey-in/jevrail/internal/pipeline"
-	"github.com/SamanPandey-in/jevrail/internal/policy"
-	"github.com/SamanPandey-in/jevrail/internal/tier0"
+	"github.com/samanx10/jevrail/internal/config"
+	"github.com/samanx10/jevrail/internal/pipeline"
+	"github.com/samanx10/jevrail/internal/policy"
+	"github.com/samanx10/jevrail/internal/tier0"
 )
 
 // Entry is one line of the corpus JSONL.

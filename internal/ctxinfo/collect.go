@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/SamanPandey-in/jevrail/internal/shellparse"
+	"github.com/samanx10/jevrail/internal/shellparse"
 )
 
 // GitState is a compact summary of the repo's working tree.

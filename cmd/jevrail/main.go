@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/SamanPandey-in/jevrail/internal/adapter"
-	"github.com/SamanPandey-in/jevrail/internal/audit"
-	"github.com/SamanPandey-in/jevrail/internal/config"
-	"github.com/SamanPandey-in/jevrail/internal/pipeline"
+	"github.com/samanx10/jevrail/internal/adapter"
+	"github.com/samanx10/jevrail/internal/audit"
+	"github.com/samanx10/jevrail/internal/config"
+	"github.com/samanx10/jevrail/internal/pipeline"
 )
 
 func main() {

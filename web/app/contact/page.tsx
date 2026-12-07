@@ -31,7 +31,7 @@ const contactLinks = [
   {
     icon: Github,
     label: "GitHub",
-    value: "SamanPandey-in/jevrail",
+    value: "samanx10/jevrail",
     href: GITHUB_URL,
     description: "Open an issue — especially the exact command that was wrongly blocked or allowed.",
   },

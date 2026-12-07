@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/SamanPandey-in/jevrail/internal/config"
+	"github.com/samanx10/jevrail/internal/config"
 )
 
 func cmdConfigure(args []string) error {
